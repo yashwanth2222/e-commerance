@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My E-Commerce</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<h1>My Online Store</h1>
+
+<a href="products.html">View Products</a>
+<a href="cart.html">Cart</a>
+
+<p>Welcome to my learning e-commerce website!</p>
+
+</body>
+</html>
